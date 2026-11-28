@@ -357,7 +357,8 @@ entrypoint = "./functions/email_poll/index.ts"
 
 [functions.accounts_approval_notify]
 enabled = true
-verify_jwt = true
+# Compatibility hook authenticates its mandatory shared secret in the handler.
+verify_jwt = false
 import_map = "./functions/accounts_approval_notify/deno.json"
 # Uncomment to specify a custom file path to the entrypoint.
 # Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
